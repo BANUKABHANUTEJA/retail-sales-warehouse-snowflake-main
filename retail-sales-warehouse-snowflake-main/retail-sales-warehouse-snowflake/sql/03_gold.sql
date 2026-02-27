@@ -35,3 +35,6 @@ FROM SILVER.FACT_SALES
 GROUP BY store_id
 ORDER BY total_sales DESC
 LIMIT 10;
+
+-- select * from GOLD.SALES_BY_STATE;
+-- select * from GOLD.SALES_BY_YEAR;
